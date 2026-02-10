@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SentinelDAO: AI-Powered Governance Simulation
 
-## Getting Started
+![SentinelDAO Banner](https://img.shields.io/badge/Status-Simulation%20Ready-green)
 
-First, run the development server:
+**SentinelDAO** adalah platform **Governance (Tata Kelola) Cerdas** yang dirancang untuk membantu orang awam berpartisipasi dalam organisasi digital (DAO) dengan aman dan percaya diri.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Sistem ini bertindak sebagai **"Asisten Pribadi & Satpam Digital"** Anda saat menghadapi proposal teknis yang rumit.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![Landing Page Preview](public/screenshots/landing.png)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Fitur Utama
 
-## Learn More
+### 1. 🤖 Analisis AI Instan
+Tidak perlu pusing membaca kode program atau dokumen hukum yang tebal.
+*   **Peringkas**: AI menerjemahkan bahasa teknis menjadi bahasa manusia yang sederhana.
+*   **Deteksi Resiko**: AI memberi peringatan MERAH jika ada potensi penipuan atau bahaya dalam proposal.
+*   **Rekomendasi**: AI memberi saran (Setuju/Tolak) berdasarkan analisis keamanan.
 
-To learn more about Next.js, take a look at the following resources:
+### 2. ⚡ Dashboard "Pusat Komando"
+![Dashboard Preview](public/screenshots/dashboard.png)
+Tampilan bersih yang memisahkan hal penting dan tidak penting.
+*   **Smart Filter**: Hanya menampilkan proposal **AKTIF** yang butuh tindakan Anda segera.
+*   **Statistik**: Melihat saldo kas organisasi dan kekuatan voting Anda secara real-time.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. 🗳️ Simulasi Voting (Tanpa Resiko)
+Belajar menjadi pengelola organisasi tanpa takut salah pencet atau kehilangan uang.
+*   **Tanpa Gas Fee**: Voting gratis dalam mode simulasi.
+*   **Real-time Feedback**: Lihat persentase dukungan berubah sesaat setelah Anda voting.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 4. 📝 Pembuatan Proposal Mandiri
+Siapapun bisa menjadi inisiator perubahan.
+*   Buat usulan baru melalui formulir yang mudah.
+*   Sistem otomatis menyimpan proposal Anda (lokal) dan AI langsung menganalisisnya.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Cara Menjalankan Sistem
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pastikan Anda sudah menginstal **Node.js** di komputer Anda.
+
+1.  **Install dependencies** (hanya perlu sekali):
+    ```bash
+    npm install
+    ```
+
+2.  **Jalankan Aplikasi**:
+    ```bash
+    npm run dev
+    ```
+
+3.  **Buka di Browser**:
+    Kunjungi `http://localhost:3000`
+
+---
+
+## 🎮 Panduan Penggunaan (Walkthrough)
+
+1.  **Masuk ke Sistem**:
+    *   Klik tombol **"Connect Wallet"** di pojok kanan atas.
+    *   (Tidak perlu punya MetaMask, ini mode simulasi).
+
+2.  **Membaca & Voting**:
+    *   Pilih salah satu proposal di **Dashboard**.
+    *   Baca **"AI Analysis"** di sebelah kanan layar.
+    *   Klik **Vote YES** atau **NO**. Lihat hasilnya berubah!
+
+3.  **Membuat Proposal**:
+    *   Klik tombol **"New Proposal"** di Dashboard.
+    *   Isi Judul (misal: "Makan Siang Gratis untuk DAO").
+    *   Isi Deskripsi.
+    *   Klik **Submit**.
+    *   Cek Dashboard, proposal Anda sudah muncul!
+
+---
+
+## ⚙️ Teknologi
+
+*   **Framework**: Next.js 16 (App Router)
+*   **Bahasa**: TypeScript
+*   **Styling**: Tailwind CSS / Shadcn
+*   **Animasi**: Framer Motion
+*   **Mode**: Full Simulation (Local storage persistence)
+
+---
+
+**© 2026 SentinelDAO Team**
+_Making Decentralization Accessible for Everyone._
